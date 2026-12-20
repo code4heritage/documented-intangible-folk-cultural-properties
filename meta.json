@@ -14,17 +14,17 @@
     "publisher": "文化庁",
     "url": "https://kunishitei.bunka.go.jp/",
     "terms_url": "https://kunishitei.bunka.go.jp/top/policy",
-    "accessed_date": "2026-10-12",
-    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年10月12日に利用）\n上記を加工して作成"
+    "accessed_date": "2026-12-21",
+    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年12月21日に利用）\n上記を加工して作成"
   },
   "generator": {
     "name": "heritage-crawler",
     "version": "0.1.0"
   },
   "counts": {
-    "records": 662,
+    "records": 663,
     "files": 48,
-    "with_coordinates": 20
+    "with_coordinates": 21
   },
   "labels": {
     "ledger_id": "台帳ID",
@@ -51,28 +51,28 @@
     "has_photo": "写真の有無"
   },
   "fields": {
-    "ledger_id": 662,
-    "managed_id": 662,
-    "category_code": 662,
-    "category_name": 662,
-    "url": 662,
-    "name": 662,
-    "name_kana": 662,
-    "types": 662,
-    "notes": 297,
-    "designation_kind": 662,
-    "designation_number": 553,
-    "designated_date": 662,
-    "criteria": 308,
-    "prefecture": 643,
-    "address": 21,
-    "latitude": 20,
-    "longitude": 20,
-    "protection_organization": 652,
-    "description": 607,
-    "detailed_description": 298,
-    "has_attachment": 662,
-    "has_photo": 662
+    "ledger_id": 663,
+    "managed_id": 663,
+    "category_code": 663,
+    "category_name": 663,
+    "url": 663,
+    "name": 663,
+    "name_kana": 663,
+    "types": 663,
+    "notes": 298,
+    "designation_kind": 663,
+    "designation_number": 554,
+    "designated_date": 663,
+    "criteria": 309,
+    "prefecture": 644,
+    "address": 22,
+    "latitude": 21,
+    "longitude": 21,
+    "protection_organization": 653,
+    "description": 608,
+    "detailed_description": 299,
+    "has_attachment": 663,
+    "has_photo": 663
   },
   "facets": {
     "types": {
@@ -83,19 +83,19 @@
       "渡来芸・舞台芸": 83,
       "年中行事": 65,
       "神楽": 65,
-      "生産・生業": 61,
+      "生産・生業": 62,
       "田楽": 45,
       "その他": 37,
       "人生・儀礼": 15,
       "娯楽・競技": 15,
+      "民俗技術": 15,
       "延年・おこない": 14,
-      "民俗技術": 14,
       "社会生活（民俗知識）": 12,
       "語り物・祝福芸": 8,
       "衣食住": 2
     },
     "prefecture": {
-      "長野県": 27,
+      "長野県": 28,
       "静岡県": 26,
       "長崎県": 25,
       "愛知県": 24,
@@ -145,12 +145,12 @@
     },
     "criteria": {
       "（一）由来、内容等において我が国民の基盤的な生活文化の特色を示すもので典型的なもの": 268,
-      "（三）地域的特色を示すもの": 40,
+      "（三）地域的特色を示すもの": 41,
       "（二）芸能の変遷の過程を示すもの": 26,
       "（二）技術の変遷の過程を示すもの": 1
     },
     "designation_kind": {
-      "選択": 662
+      "選択": 663
     }
   },
   "files": [
@@ -272,7 +272,7 @@
       "path": "data/20_nagano.jsonl",
       "area_code": "20",
       "area_name": "長野県",
-      "records": 27
+      "records": 28
     },
     {
       "path": "data/21_gifu.jsonl",
